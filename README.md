@@ -1,8 +1,8 @@
 # 👩🏽‍💻 Mirella Carvalho
 
-**`Desenvolvedora Front-end`**
+**`Desenvolvedora FullStack`**
 
-Me chamo Mirella Carvalho Sousa e sou estudante de Análise e Desenvolvimento de Sistemas na Unicsul, com interesse em desenvolvimento web e tecnologia.
+Me chamo Mirella Carvalho e sou estudante de Análise e Desenvolvimento de Sistemas na Unicsul, com interesse em desenvolvimento web e tecnologia.
 
 ---
 
@@ -33,6 +33,24 @@ Me chamo Mirella Carvalho Sousa e sou estudante de Análise e Desenvolvimento de
     width="30px"
     style="padding-right: 10px;"
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+/>
+
+<img
+    align="left"
+    alt="JAVA"
+    title="JAVA"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg"
+/>
+
+<img
+    align="left"
+    alt="SQL"
+    title="SQL"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqldeveloper/sqldeveloper-original.svg"
 />
 
 <br/>
